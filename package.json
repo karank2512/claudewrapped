@@ -1,0 +1,45 @@
+{
+  "name": "claudewrapped",
+  "version": "1.0.0",
+  "description": "Your year with Claude, Spotify Wrapped style: an animated story, a share card and a video from your Claude Code history and claude.ai chats. Runs 100% locally.",
+  "keywords": [
+    "claude",
+    "claude-code",
+    "claude-ai",
+    "wrapped",
+    "spotify-wrapped",
+    "year-in-review",
+    "stats",
+    "cli"
+  ],
+  "homepage": "https://github.com/karank2512/claudewrapped#readme",
+  "bugs": {
+    "url": "https://github.com/karank2512/claudewrapped/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/karank2512/claudewrapped.git"
+  },
+  "license": "MIT",
+  "author": "Karan Kapur",
+  "type": "module",
+  "bin": {
+    "claudewrapped": "bin/claude-wrapped.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "viewer",
+    "demo",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/claude-wrapped.js --demo",
+    "start": "node bin/claude-wrapped.js"
+  }
+}

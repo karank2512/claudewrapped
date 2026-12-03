@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.log
+
+# Personal output: never commit a real story, its stats or a chat export
+claude-wrapped-*.html
+claude-wrapped-*.json
+claude-wrapped-*.png
+*.zip
+conversations.json
+users.json
+/out/
