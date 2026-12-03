@@ -1,5 +1,5 @@
 {
-  "name": "claudewrapped",
+  "name": "my-claude-wrapped",
   "version": "1.0.0",
   "description": "Your year with Claude, Spotify Wrapped style: an animated story, a share card and a video from your Claude Code history and claude.ai chats. Runs 100% locally.",
   "keywords": [
@@ -24,7 +24,7 @@
   "author": "Karan Kapur",
   "type": "module",
   "bin": {
-    "claudewrapped": "bin/claude-wrapped.js"
+    "my-claude-wrapped": "bin/claude-wrapped.js"
   },
   "files": [
     "bin",

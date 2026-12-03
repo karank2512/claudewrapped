@@ -27,11 +27,11 @@ const clay = paint('38;2;217;119;87');
 const log = (...a) => console.error(...a);
 
 const HELP = `
-${bold('claudewrapped')} ${dim('v' + PKG.version)}
+${bold(PKG.name)} ${dim('v' + PKG.version)}
 Your year with Claude, Spotify Wrapped style. Runs entirely on your computer.
 
 ${bold('Usage')}
-  npx claudewrapped [options]
+  npx ${PKG.name} [options]
 
 ${bold('Options')}
   --year <yyyy>        Year to wrap (default: this year)
@@ -219,7 +219,7 @@ async function main() {
   try {
     o = parseArgs(process.argv.slice(2));
   } catch (e) {
-    log(`claudewrapped: ${e.message}\nRun with --help to see the options.`);
+    log(`${PKG.name}: ${e.message}\nRun with --help to see the options.`);
     process.exit(2);
   }
   if (o.help) return void console.log(HELP);
@@ -396,6 +396,6 @@ function revealFile(file) {
 }
 
 main().catch((e) => {
-  log(`\nclaudewrapped: ${e && e.stack ? e.stack : e}`);
+  log(`\n${PKG.name}: ${e && e.stack ? e.stack : e}`);
   process.exit(1);
 });

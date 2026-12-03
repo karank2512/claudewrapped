@@ -100,7 +100,8 @@ body.record #toolbar, body.record #hint, body.record #toast, body.record .tap-hi
 body.record .record-only { display: block; }
 .card-foot { border-top: 0.35cqw solid currentColor; padding-top: 1.8cqh; display: flex; flex-direction: column; gap: 0.8cqh; }
 .cta-line { font-weight: 800; font-size: 4.4cqw; }
-.cmd { display: inline-flex; align-items: center; gap: 3cqw; align-self: flex-start; font-size: 6.4cqw; font-weight: 700; color: var(--ink); background: var(--paper); padding: 2.2cqh 5cqw; border-radius: 3cqw; box-shadow: 0 1.4cqw 0 var(--clay); }
+/* One line, never wrapped at a hyphen; 5.2cqw fits a command of about 24 characters. */
+.cmd { display: inline-flex; align-items: center; gap: 2.6cqw; align-self: flex-start; white-space: nowrap; font-size: 5.2cqw; font-weight: 700; color: var(--ink); background: var(--paper); padding: 2.2cqh 5cqw; border-radius: 3cqw; box-shadow: 0 1.4cqw 0 var(--clay); }
 .cmd .prompt { color: var(--clay); }
 body.record, body.record #frame { cursor: none; }
 

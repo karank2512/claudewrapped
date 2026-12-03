@@ -74,7 +74,7 @@ test('demo data builds a complete story with no NaN', () => {
 
 test('rendered page is self-contained, locked down and valid JS', () => {
   const data = demoWrapped({ year: 2026 });
-  data.cta = 'npx claudewrapped';
+  data.cta = 'npx my-claude-wrapped';
   const html = renderHtml(data);
   assert.match(html, /Content-Security-Policy" content="default-src 'none';[^"]*connect-src 'none'/);
   assert.doesNotMatch(html, /https?:\/\//, 'no network URLs anywhere');
