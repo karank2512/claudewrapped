@@ -764,7 +764,7 @@ const SLIDES = [
             h('button', { class: 'btn ghost', 'data-action': 'copy', type: 'button' }, 'Copy image'))),
           r(7, h('div', { class: 'foot no-record' }, 'The card shows totals only. No project names, titles or prompts.')),
           r(6, h('div', { class: 'record-only card-foot' },
-            h('div', { class: 'cta-line' }, `Get yours: ${DATA.cta || 'npx my-claude-wrapped'}`),
+            h('div', { class: 'cta-line' }, `Get yours: ${DATA.cta || 'npx my-claude-wrapped@1.0.1'}`),
             h('div', { class: 'foot' }, 'Unofficial fan project. Not affiliated with Anthropic.'))),
         ),
       ];
@@ -807,7 +807,7 @@ const SLIDES = [
         grow(),
         wordsEl('Get yours.', 'h1 xl'),
         gap('m'),
-        r(3, h('div', { class: 'cmd mono' }, h('span', { class: 'prompt' }, '$'), DATA.cta || 'npx my-claude-wrapped'), 'pop late'),
+        r(3, h('div', { class: 'cmd mono' }, h('span', { class: 'prompt' }, '$'), DATA.cta || 'npx my-claude-wrapped@1.0.1'), 'pop late'),
         gap('m'),
         r(4, h('p', { class: 'body lg', style: { maxWidth: '80cqw' } }, 'Your year in Claude Code and claude.ai. It runs on your computer and uploads nothing.'), 'late'),
         grow(),

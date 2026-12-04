@@ -1,6 +1,6 @@
 {
   "name": "my-claude-wrapped",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Your year with Claude, Spotify Wrapped style: an animated story, a share card and a video from your Claude Code history and claude.ai chats. Runs 100% locally.",
   "keywords": [
     "claude",

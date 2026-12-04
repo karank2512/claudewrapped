@@ -3,7 +3,7 @@
 Your year with Claude, Spotify Wrapped style. One command turns your Claude Code history and claude.ai chats into an animated story, a share card and a video you can post. It runs entirely on your computer.
 
 ```sh
-npx my-claude-wrapped
+npx my-claude-wrapped@1.0.1
 ```
 
 <p>
@@ -11,7 +11,7 @@ npx my-claude-wrapped
   <img src="docs/demo-card.png" width="300" alt="The share card">
 </p>
 
-<sub>Made-up demo data. Try it with `npx my-claude-wrapped --demo`.</sub>
+<sub>Made-up demo data. Try it with `npx my-claude-wrapped@1.0.1 --demo`.</sub>
 
 > **Heads up:** Claude Code deletes transcripts after 30 days by default, so your first Wrapped may only cover the last month. Add `"cleanupPeriodDays": 365` to `~/.claude/settings.json` to keep a full year from now on. [More](#only-seeing-the-last-month)
 
@@ -33,7 +33,7 @@ It reads every place Claude Code runs, because they all keep transcripts in the 
 ## Make a video to post
 
 ```sh
-npx my-claude-wrapped --video
+npx my-claude-wrapped@1.0.1 --video
 ```
 
 This records your highlight reel as a 1080×1920 MP4, about a minute long, ready for X, LinkedIn, Reddit or a story. It follows the share card's rules: your first name and totals, no project names, titles or prompts.
@@ -44,7 +44,7 @@ It needs Google Chrome (or Chromium, Edge or Brave) and [ffmpeg](https://ffmpeg.
 
 1. On claude.ai, go to **Settings > Privacy > Export data**.
 2. You'll get an email with a download link. Save the zip to your Downloads folder.
-3. Run `npx my-claude-wrapped` again. It finds exports in Downloads, Desktop and Documents.
+3. Run `npx my-claude-wrapped@1.0.1` again. It finds exports in Downloads, Desktop and Documents.
 
 Use more than one account? Export from each and keep both zips in Downloads, or pass `--chats` once per file.
 
@@ -99,7 +99,7 @@ Claude Code deletes transcripts after 30 days unless you change it, and deleted 
 Point `--claude-dir` at that Claude folder, or at a copy of its `projects` folder:
 
 ```sh
-npx my-claude-wrapped --claude-dir /Users/agent/.claude --claude-dir ~/from-my-laptop/projects
+npx my-claude-wrapped@1.0.1 --claude-dir /Users/agent/.claude --claude-dir ~/from-my-laptop/projects
 ```
 
 A session found in two places, such as a backup and the live folder, is counted once. If other accounts on your computer have Claude Code history you can read, Claude Wrapped mentions them; it never reads them unless you pass them in.
